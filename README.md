@@ -15,7 +15,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=AI+Systems+Architect+%26+Computer+Vision;Architect+of+CleanConnect+AI+(EcoTrack);Asynchronous+FastAPI+Microservices;Student+%40+ITM+GIDA%2C+Gorakhpur" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=20&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=AI+Systems+Architect+%26+Computer+Vision;Architect+of+EcoTrack+AI;Asynchronous+FastAPI+Microservices;Student+%40+ITM+GIDA%2C+Gorakhpur" alt="Typing SVG" />
 
 </div>
 
@@ -25,7 +25,7 @@
 
 I am an **AI Systems Developer & Software Architect** from **Gorakhpur, Uttar Pradesh, India**. Currently pursuing a Bachelor of Computer Applications (BCA) at **ITM GIDA Gorakhpur**, I engineer production-grade civic intelligence platforms, automated computer vision verification gates, and zero-brokerage/zero-cost cloud microservices that solve real-world community challenges.
 
-- 🌿 **Lead Architect & Developer of CleanConnect AI (EcoTrack):** Next-Gen AI Civic Cleanliness & Municipal Waste Intelligence platform (compliant with IEEE Std 830-1998) featuring Google Gemini Vision multimodal hazard triage, OpenCV SSIM 75%+ before-and-after proof verification gate, asynchronous FastAPI microservices, and zero-cost ($0 USD) cloud infrastructure across Vercel & Render.
+- 🌿 **Lead Architect & Developer of EcoTrack AI:** Next-Gen AI Civic Cleanliness & Municipal Waste Intelligence platform (compliant with IEEE Std 830-1998) featuring Google Gemini Vision multimodal hazard triage, OpenCV SSIM 75%+ before-and-after proof verification gate, asynchronous FastAPI microservices, and zero-cost ($0 USD) cloud infrastructure across Vercel & Render.
 - ⚡ **Architect of Smart Campus Energy:** Real-time IoT power telemetry with heuristic peak-load anomaly detection and automated energy conservation workflows.
 - 💻 **Founder & Builder of Personal Developer Vault:** Cyberpunk dark-glassmorphism portfolio ecosystem with 1-click printable ATS-friendly resume engine and smart client-side device routing.
 - 🏅 **Honors & Credentials:** Certified in Advance Diploma in Computer Applications (**ADCA** with distinction from MDCIT, 2024), Basic Computer Certification (NIIT Foundation, 2023), and active builder at ITM GIDA Gorakhpur.
@@ -37,7 +37,7 @@ I am an **AI Systems Developer & Software Architect** from **Gorakhpur, Uttar Pr
 
 | Venture / Project | Domain / Category | Core Architecture & Stack | Live Status |
 |:---|:---|:---|:---:|
-| **[🌿 CleanConnect AI (EcoTrack)](https://ecotrackaipwd-frontend.vercel.app/)** | Civic Cleanliness & Municipal Waste Intelligence (IEEE 830) | FastAPI, Python 3.11, Google Gemini Vision, OpenCV (SSIM), SQLite WAL, Vercel & Render | 🚀 **[Live Platform](https://ecotrackaipwd-frontend.vercel.app/)** · [Repo](https://github.com/digitalminddilip/ecotrackaipwd) · [Docs](https://ecotrackaipwd-1.onrender.com/docs) |
+| **[🌿 EcoTrack AI](https://ecotrackaipwd-frontend.vercel.app/)** | Civic Cleanliness & Municipal Waste Intelligence (IEEE 830) | FastAPI, Python 3.11, Google Gemini Vision, OpenCV (SSIM), SQLite WAL, Vercel & Render | 🚀 **[Live Platform](https://ecotrackaipwd-frontend.vercel.app/)** · [Repo](https://github.com/digitalminddilip/ecotrackaipwd) · [Docs](https://ecotrackaipwd-1.onrender.com/docs) |
 | **[⚡ Smart Campus Energy](https://digitalminddilip.github.io/portfolio/#projects)** | IoT Telemetry & Campus Sustainability Analytics | Python, FastAPI, Heuristic Anomaly Engine, Chart.js Analytics | 🔬 **[Prototype](https://digitalminddilip.github.io/portfolio/#projects)** |
 | **[🌐 Personal Developer Portfolio](https://digitalminddilip.github.io/portfolio/)** | Developer Space & ATS-Friendly Resume Vault | Vanilla HTML5/CSS3, ES6+ JS, Glassmorphism, Print Engine | 🌐 **[Live Portfolio](https://digitalminddilip.github.io/portfolio/)** · [Repo](https://github.com/digitalminddilip/portfolio) |
 
